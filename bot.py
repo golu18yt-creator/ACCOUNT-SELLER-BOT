@@ -2435,12 +2435,19 @@ async def start_http_server():
 async def main():
     logging.basicConfig(level=logging.INFO)
     mongo_client.admin.command("ping")
-    print("MongoDB connected! Bloodline TG Account Store is starting...", flush=True)
-    runner = await start_http_server()
+    print(
+        "MongoDB connected! Bloodline TG Account Store is starting...",
+        flush=True,
+    )
+    runner = await start_http_server()  # <-- dp.start_polling(bot) se theek pehle
     try:
         await dp.start_polling(bot)
     finally:
         await runner.cleanup()
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
 
 
 if __name__ == "__main__":
