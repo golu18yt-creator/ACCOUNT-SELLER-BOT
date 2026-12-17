@@ -237,12 +237,13 @@ def with_support_footer(msg: str) -> str:
     return f"{msg}\n\n{SUPPORT_OWNER_LINE}"
 
 
+
 DEFAULT_WELCOME_TEMPLATE = (
     f"{p_emoji(EMOJI_CROWN, '👑')} <b>WELCOME TO AAYU ACCOUNT STORE</b> {p_emoji(EMOJI_CROWN, '👑')}\n"
     "══════════════════════════════\n"
     "👋 Welcome, <b>{username}</b>!\n"
     "🆔 User ID: <code>{id}</code>\n"
-    f"{p_emoji(EMOJI_WALLET, '💵')} Balance: <code>₹{balance:.2f}</code>\n\n"
+    f"{p_emoji(EMOJI_WALLET, '💵')} Balance: <code>₹{{balance:.2f}}</code>\n\n"
     "✨ <b>Bot Features:</b>\n"
     "• Instant digital account delivery &amp; session export\n"
     "• Quick wallet Top-Up, Withdraw, Redeem Codes &amp; Daily Bonus\n"
@@ -255,6 +256,8 @@ DEFAULT_WELCOME_TEMPLATE = (
     f"{p_emoji(EMOJI_DEV, '🧑‍💻')} <b>Developer:</b> @Kya_Karoge_Jaanke_Laadle\n"
     "══════════════════════════════\n"
     "👇 Choose an option below to continue:"
+)
+
 )
 
 TEXTS = {
